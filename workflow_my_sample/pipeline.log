@@ -1,0 +1,72 @@
+=== Pipeline Started: Mon 14 Dec 20:43:23 GMT 2026 ===
+Running BWA alignment and direct SAM-to-BAM sorting stream...
+[M::bwa_idx_load_from_disk] read 0 ALT contigs
+[E::main_mem] fail to open file `data/SRR5252327_1.fastq.gz'.
+=== Pipeline Started: Mon 14 Dec 20:43:40 GMT 2026 ===
+Running BWA alignment and direct SAM-to-BAM sorting stream...
+[M::bwa_idx_load_from_disk] read 0 ALT contigs
+[E::main_mem] fail to open file `data/SRR5252327_1.fastq.gz'.
+=== Pipeline Started: Mon 14 Dec 21:33:44 GMT 2026 ===
+Running BWA alignment and direct SAM-to-BAM sorting stream...
+[M::bwa_idx_load_from_disk] read 0 ALT contigs
+[M::process] read 13012 sequences (1820778 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 5410, 0, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (151, 206, 270)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 508)
+[M::mem_pestat] mean and std.dev: (214.49, 88.53)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 627)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 13012 reads in 0.777 CPU sec, 0.779 real sec
+[main] Version: 0.7.18-r1243-dirty
+[main] CMD: bwa mem -R @RG\tID:my_sample\tPL:illumina\tSM:my_sample /mnt/clusters/sponsa/data/classdata/MET994/UNIX/resources/BWA/hg38.fasta data/SRR5252327_1.fastq.gz data/SRR5252327_2.fastq.gz
+[main] Real time: 2.345 sec; CPU: 2.219 sec
+Generating Pileup and calling variants...
+[mpileup] 1 samples in 1 input files
+Only SNPs will be reported
+Warning: No p-value threshold provided, so p-values will not be calculated
+Min coverage:	2
+Min reads2:	2
+Min var freq:	0.2
+Min avg qual:	15
+P-value thresh:	0.01
+Reading input from workflow_my_sample/variants/my_sample.pileup
+52172 bases in pileup file
+23 variant positions (22 SNP, 1 indel)
+2 were failed by the strand-filter
+20 variant positions reported (20 SNP, 0 indel)
+Extracting genotype information to CSV...
+=== Pipeline Started: Mon 14 Dec 21:38:34 GMT 2026 ===
+Running BWA alignment and direct SAM-to-BAM sorting stream...
+[M::bwa_idx_load_from_disk] read 0 ALT contigs
+[M::process] read 13012 sequences (1820778 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 5410, 0, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (151, 206, 270)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 508)
+[M::mem_pestat] mean and std.dev: (214.49, 88.53)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 627)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 13012 reads in 0.771 CPU sec, 0.772 real sec
+[main] Version: 0.7.18-r1243-dirty
+[main] CMD: bwa mem -R @RG\tID:my_sample\tPL:illumina\tSM:my_sample /mnt/clusters/sponsa/data/classdata/MET994/UNIX/resources/BWA/hg38.fasta data/SRR5252327_1.fastq.gz data/SRR5252327_2.fastq.gz
+[main] Real time: 2.329 sec; CPU: 2.207 sec
+Generating Pileup and calling variants...
+[mpileup] 1 samples in 1 input files
+Only SNPs will be reported
+Warning: No p-value threshold provided, so p-values will not be calculated
+Min coverage:	8
+Min reads2:	2
+Min var freq:	0.2
+Min avg qual:	15
+P-value thresh:	0.01
+Reading input from workflow_my_sample/variants/my_sample.pileup
+52172 bases in pileup file
+23 variant positions (22 SNP, 1 indel)
+2 were failed by the strand-filter
+20 variant positions reported (20 SNP, 0 indel)
+Extracting genotype information to CSV...
