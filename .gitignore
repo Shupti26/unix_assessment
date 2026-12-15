@@ -1,0 +1,7 @@
+*.fastq.gz
+*.sam
+*.bam
+*.bai
+*.pileup
+*.log
+*.tar.gz
